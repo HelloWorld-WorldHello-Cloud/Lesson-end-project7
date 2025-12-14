@@ -1,0 +1,6 @@
+Hello, this is an example file. Here we can write text.”> example.txt
+
+
+
+touch example.txt
+echo Hello, this is an example file. Here we can write text.”
